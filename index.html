@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>everything/can/be/pixelated(ai/editor)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="wordmark" href="#editor" id="homeLink">everything/can/be/pixelated(ai/editor)</a><a class="navlink" href="#examples" id="aboutLink" aria-label="Open examples and author"><span class="nav-label">examples&author</span><span class="nav-arrow" aria-hidden="true">⟶</span></a></header>
+<main id="editorPage">
+  <section class="workspace">
+    <div class="canvas-wrap" id="canvasWrap">
+      <div class="empty" id="emptyState"><span>drop an image here</span><label class="upload-label">or choose a file<input id="fileInput" type="file" accept="image/*"></label></div>
+      <canvas id="photoCanvas"></canvas>
+      
+    </div>
+    <div class="toolbar">
+      <div class="control-group stroke-group"><div class="control-title">stroke</div><div class="control-line"><span class="control-label">width</span><input id="strokeWidth" type="range" min="0" max="12" value="2"></div><div class="control-line"><span class="control-label">color</span><div class="swatches" data-target="stroke"></div></div></div>
+      <div class="control-group fill-group"><div class="control-title">fill</div><div class="control-line"><span class="control-label">pixel size</span><input id="pixelSize" type="range" min="4" max="48" value="16"></div><div class="control-line"><span class="control-label">color</span><div class="swatches" data-target="fill"></div></div></div>
+      <div class="actions"><button id="detectBtn" class="plain-btn" disabled>select region</button><button id="downloadBtn" class="download" disabled>download</button></div>
+    </div>
+  </section>
+</main>
+<main id="examplesPage" hidden>
+  <section class="about-layout">
+    <aside class="author">
+      <img class="author-photo" src="assets/author.png" alt="Author portrait">
+      <p>I am a proud student of the first cohort of the design program at CU. I enjoy experimenting with graphics.</p>
+    </aside>
+  </section>
+  <section class="photo-grid" aria-label="Examples">
+    <img src="assets/pixelated-01.png" alt="Pixelated image example 1">
+    <img src="assets/pixelated-02.png" alt="Pixelated image example 2">
+    <img src="assets/pixelated-03.png" alt="Pixelated image example 3">
+    <img src="assets/pixelated-04.png" alt="Pixelated image example 4">
+    <img src="assets/pixelated-05.png" alt="Pixelated image example 5">
+  </section>
+</main>
+<script src="app.js" defer></script>
+</body></html>
